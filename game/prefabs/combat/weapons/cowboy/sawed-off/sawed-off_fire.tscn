@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dh35js57npca1"]
+
+[ext_resource type="Script" uid="uid://b31bvn7vwkgsb" path="res://code/scripts/combat/attacks/projectile.gd" id="1_5qypg"]
+[ext_resource type="Texture2D" uid="uid://dj7xi41qfou37" path="res://art/graphics/2d/sprites/weapons/cowboys/shotgun/shotgun_fire.png" id="2_08dfu"]
+[ext_resource type="PackedScene" uid="uid://b3y0knjy8c1ed" path="res://game/components/c_health.tscn" id="3_78uyh"]
+[ext_resource type="PackedScene" uid="uid://6fgqrllni11i" path="res://game/components/c_expiration.tscn" id="4_gggd3"]
+[ext_resource type="PackedScene" uid="uid://cetteqdfy30yl" path="res://game/components/c_hitbox.tscn" id="5_hd4ch"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_q1evi"]
+radius = 0.2
+
+[node name="fire_shotgun" type="Node3D" unique_id=1802382944 groups=["Attack"]]
+script = ExtResource("1_5qypg")
+
+[node name="sprite" type="Sprite3D" parent="." unique_id=549583699]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+pixel_size = 0.0625
+billboard = 1
+texture_filter = 0
+texture = ExtResource("2_08dfu")
+
+[node name="c_health" parent="." unique_id=1814618233 instance=ExtResource("3_78uyh")]
+
+[node name="c_expiration" parent="." unique_id=2121433950 instance=ExtResource("4_gggd3")]
+wait_time = 0.25
+
+[node name="c_hitbox" parent="." unique_id=1632287062 node_paths=PackedStringArray("master") instance=ExtResource("5_hd4ch")]
+collision_mask = 0
+master = NodePath("..")
+
+[node name="shape" type="CollisionShape3D" parent="c_hitbox" unique_id=104815964]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.91083e-11, 0, 0)
+shape = SubResource("SphereShape3D_q1evi")
+
+[connection signal="timeout" from="c_expiration" to="c_expiration" method="_timeout"]

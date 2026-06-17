@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Weapon" format=3 uid="uid://dd4hf7kc8qshw"]
+
+[ext_resource type="PackedScene" uid="uid://btnajmmc5iwgc" path="res://game/prefabs/combat/weapons/cowboy/magnum/magnum_fire.tscn" id="1_upl46"]
+[ext_resource type="PackedScene" uid="uid://b7gluhmni1x5o" path="res://game/prefabs/combat/weapons/cowboy/magnum/magnum_prefab.tscn" id="2_i2dt2"]
+[ext_resource type="Script" uid="uid://c4qw6b21gf06e" path="res://code/scripts/systems/resources/weapons/weapon.gd" id="3_7hr0u"]
+
+[resource]
+script = ExtResource("3_7hr0u")
+renderer = ExtResource("2_i2dt2")
+fire = ExtResource("1_upl46")
+accuracy = 15.0
+metadata/_custom_type_script = "uid://c4qw6b21gf06e"

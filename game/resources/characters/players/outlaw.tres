@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="PlayerCharacter" format=3 uid="uid://fpjvfbls7380"]
+
+[ext_resource type="Script" uid="uid://bwsy6wi1ixet4" path="res://code/scripts/systems/resources/characters/player_character.gd" id="1_sfvbh"]
+[ext_resource type="ArrayMesh" uid="uid://1j3x7sww1aj2" path="res://art/graphics/3d/meshes/characters/players/cowboy/player_outlaw.res" id="2_4h7aa"]
+
+[resource]
+script = ExtResource("1_sfvbh")
+ability = "lasso"
+armor = 3
+speed = 10.0
+skin = ExtResource("2_4h7aa")
+prefix = "_player"
+metadata/_custom_type_script = "uid://bwsy6wi1ixet4"

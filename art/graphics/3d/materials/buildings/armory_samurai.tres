@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bmeu1kconywh"]
+
+[ext_resource type="Texture2D" uid="uid://boh5w50dgx7um" path="res://art/graphics/2d/textures/buildings/armory_samurai.png" id="1_ekag1"]
+
+[resource]
+resource_name = "armory_samurai"
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+cull_mode = 2
+shading_mode = 0
+albedo_texture = ExtResource("1_ekag1")
+texture_filter = 2

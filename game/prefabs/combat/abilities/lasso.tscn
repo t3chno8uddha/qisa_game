@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://b8bcd2qwrqueg"]
+
+[ext_resource type="Texture2D" uid="uid://dj4brbd8yilxd" path="res://art/graphics/2d/sprites/characters/cowboy/abilities/lasso.png" id="1_pyocr"]
+
+[node name="lasso" type="Node3D"]
+
+[node name="sprite" type="Sprite3D" parent="."]
+pixel_size = 0.0625
+texture_filter = 0
+texture = ExtResource("1_pyocr")

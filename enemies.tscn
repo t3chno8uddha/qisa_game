@@ -1,0 +1,165 @@
+[gd_scene format=3 uid="uid://b8nadcfa74unk"]
+
+[ext_resource type="PackedScene" uid="uid://3fnefigtplk0" path="res://game/prefabs/combat/enemies/short.tscn" id="1_qglgh"]
+[ext_resource type="Resource" uid="uid://brk6ry6dan6w2" path="res://game/resources/characters/enemies/cowboys/cowboy_short_a.tres" id="2_30rnt"]
+[ext_resource type="Resource" uid="uid://dqjgq1lhvod6a" path="res://game/resources/weapons/cowboy/_shank.tres" id="3_ed8km"]
+[ext_resource type="Resource" uid="uid://bgbxa5lutydqn" path="res://game/resources/characters/enemies/cowboys/cowboy_short_b.tres" id="4_lsq75"]
+[ext_resource type="Resource" uid="uid://bj7njojbhe3ut" path="res://game/resources/weapons/cowboy/_mini-magnum.tres" id="5_xsva7"]
+[ext_resource type="PackedScene" uid="uid://dk1d3nt0wvt12" path="res://game/prefabs/combat/enemies/medium.tscn" id="6_6y1pr"]
+[ext_resource type="Resource" uid="uid://buusmxmdxjou7" path="res://game/resources/characters/enemies/cowboys/cowboy_medium.tres" id="7_w1dv5"]
+[ext_resource type="Resource" uid="uid://dd4hf7kc8qshw" path="res://game/resources/weapons/cowboy/_magnum.tres" id="8_cqva3"]
+[ext_resource type="PackedScene" uid="uid://bshebo5cdiwf0" path="res://game/prefabs/combat/enemies/tall.tscn" id="9_rst7q"]
+[ext_resource type="Resource" uid="uid://bqoxacsxs75hl" path="res://game/resources/characters/enemies/cowboys/cowboy_tall.tres" id="10_jrgfb"]
+[ext_resource type="Resource" uid="uid://cwgcllj20cux6" path="res://game/resources/weapons/cowboy/_sawed-off.tres" id="11_61seo"]
+
+[node name="enemies" type="Node3D" unique_id=676225739]
+
+[node name="short_a" parent="." unique_id=1755864782 instance=ExtResource("1_qglgh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.877, 0, -20.727001)
+character = ExtResource("2_30rnt")
+weapon = ExtResource("3_ed8km")
+
+[node name="short_b" parent="." unique_id=1518015273 instance=ExtResource("1_qglgh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.877, 0, -12.727001)
+character = ExtResource("4_lsq75")
+weapon = ExtResource("5_xsva7")
+
+[node name="short_a2" parent="." unique_id=973606931 instance=ExtResource("1_qglgh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.403, 0, -39.753002)
+character = ExtResource("2_30rnt")
+weapon = ExtResource("3_ed8km")
+
+[node name="short_b2" parent="." unique_id=1243500623 instance=ExtResource("1_qglgh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.403001, 0, -31.753002)
+character = ExtResource("4_lsq75")
+weapon = ExtResource("5_xsva7")
+
+[node name="short_a3" parent="." unique_id=1163098363 instance=ExtResource("1_qglgh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33.263, 0, -34.902)
+character = ExtResource("2_30rnt")
+weapon = ExtResource("3_ed8km")
+
+[node name="short_b3" parent="." unique_id=415608139 instance=ExtResource("1_qglgh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.263, 0, -26.902002)
+character = ExtResource("4_lsq75")
+weapon = ExtResource("5_xsva7")
+
+[node name="short_a4" parent="." unique_id=1627625542 instance=ExtResource("1_qglgh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.6140003, 0, -25.452003)
+character = ExtResource("2_30rnt")
+weapon = ExtResource("3_ed8km")
+
+[node name="short_b4" parent="." unique_id=1106846450 instance=ExtResource("1_qglgh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3859997, 0, -17.452002)
+character = ExtResource("4_lsq75")
+weapon = ExtResource("5_xsva7")
+
+[node name="short_a5" parent="." unique_id=1935160445 instance=ExtResource("1_qglgh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.048, 0, -12.852002)
+character = ExtResource("2_30rnt")
+weapon = ExtResource("3_ed8km")
+
+[node name="short_b5" parent="." unique_id=682985075 instance=ExtResource("1_qglgh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.0480003, 0, -4.852001)
+character = ExtResource("4_lsq75")
+weapon = ExtResource("5_xsva7")
+
+[node name="short_a6" parent="." unique_id=2110020341 instance=ExtResource("1_qglgh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.593, 0, -4.9140015)
+character = ExtResource("2_30rnt")
+weapon = ExtResource("3_ed8km")
+
+[node name="short_b6" parent="." unique_id=1350020578 instance=ExtResource("1_qglgh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.593, 0, 3.0859985)
+character = ExtResource("4_lsq75")
+weapon = ExtResource("5_xsva7")
+
+[node name="short_a7" parent="." unique_id=92488501 instance=ExtResource("1_qglgh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -44.288002, 0, -12.285002)
+character = ExtResource("2_30rnt")
+weapon = ExtResource("3_ed8km")
+
+[node name="short_b7" parent="." unique_id=468679516 instance=ExtResource("1_qglgh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -36.288002, 0, -4.2850018)
+character = ExtResource("4_lsq75")
+weapon = ExtResource("5_xsva7")
+
+[node name="short_a8" parent="." unique_id=214742947 instance=ExtResource("1_qglgh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -51.722, 0, -30.744001)
+character = ExtResource("2_30rnt")
+weapon = ExtResource("3_ed8km")
+
+[node name="short_b8" parent="." unique_id=1631071381 instance=ExtResource("1_qglgh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43.722, 0, -22.744001)
+character = ExtResource("4_lsq75")
+weapon = ExtResource("5_xsva7")
+
+[node name="medium" parent="." unique_id=2107711611 instance=ExtResource("6_6y1pr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.877, 0, -28.727001)
+character = ExtResource("7_w1dv5")
+weapon = ExtResource("8_cqva3")
+
+[node name="medium2" parent="." unique_id=1968741686 instance=ExtResource("6_6y1pr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -41.895, 0, -17.639)
+character = ExtResource("7_w1dv5")
+weapon = ExtResource("8_cqva3")
+
+[node name="medium3" parent="." unique_id=520179585 instance=ExtResource("6_6y1pr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.357, 0, -8.000001)
+character = ExtResource("7_w1dv5")
+weapon = ExtResource("8_cqva3")
+
+[node name="medium4" parent="." unique_id=719933625 instance=ExtResource("6_6y1pr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.7250004, 0, -11.276001)
+character = ExtResource("7_w1dv5")
+weapon = ExtResource("8_cqva3")
+
+[node name="medium5" parent="." unique_id=2006508290 instance=ExtResource("6_6y1pr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.135, 0, -25.640001)
+character = ExtResource("7_w1dv5")
+weapon = ExtResource("8_cqva3")
+
+[node name="medium6" parent="." unique_id=819888824 instance=ExtResource("6_6y1pr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -36.918, 0, -23.12)
+character = ExtResource("7_w1dv5")
+weapon = ExtResource("8_cqva3")
+
+[node name="medium7" parent="." unique_id=678312709 instance=ExtResource("6_6y1pr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.083, 0, -9.701)
+character = ExtResource("7_w1dv5")
+weapon = ExtResource("8_cqva3")
+
+[node name="medium8" parent="." unique_id=366146998 instance=ExtResource("6_6y1pr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.309001, 0, -7.4330006)
+character = ExtResource("7_w1dv5")
+weapon = ExtResource("8_cqva3")
+
+[node name="tall" parent="." unique_id=1729777782 instance=ExtResource("9_rst7q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.877001, 0, -20.727001)
+character = ExtResource("10_jrgfb")
+weapon = ExtResource("11_61seo")
+
+[node name="tall2" parent="." unique_id=1864573161 instance=ExtResource("9_rst7q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.861001, 0, -14.742002)
+character = ExtResource("10_jrgfb")
+weapon = ExtResource("11_61seo")
+
+[node name="tall3" parent="." unique_id=982948011 instance=ExtResource("9_rst7q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.233002, 0, -12.033001)
+character = ExtResource("10_jrgfb")
+weapon = ExtResource("11_61seo")
+
+[node name="tall4" parent="." unique_id=1412492069 instance=ExtResource("9_rst7q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -36.793, 0, -28.665)
+character = ExtResource("10_jrgfb")
+weapon = ExtResource("11_61seo")
+
+[node name="tall5" parent="." unique_id=577444902 instance=ExtResource("9_rst7q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5060005, 0, -37.107002)
+character = ExtResource("10_jrgfb")
+weapon = ExtResource("11_61seo")
+
+[node name="tall6" parent="." unique_id=1198561164 instance=ExtResource("9_rst7q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.800001, 0, -43.911003)
+character = ExtResource("10_jrgfb")
+weapon = ExtResource("11_61seo")

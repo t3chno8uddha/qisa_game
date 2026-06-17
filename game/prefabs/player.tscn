@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://d0mf1b03dsj0m"]
+
+[ext_resource type="Script" uid="uid://oxc0h65gfaj3" path="res://code/scripts/player/player_container.gd" id="1_e3dqm"]
+[ext_resource type="Resource" uid="uid://fpjvfbls7380" path="res://game/resources/characters/players/outlaw.tres" id="2_winpx"]
+[ext_resource type="PackedScene" uid="uid://br2nahj7ol7u3" path="res://game/prefabs/renderers/player.tscn" id="3_lvn5y"]
+[ext_resource type="Resource" uid="uid://dd4hf7kc8qshw" path="res://game/resources/weapons/cowboy/_magnum.tres" id="3_okrjv"]
+[ext_resource type="Script" uid="uid://bylbkkkewarkl" path="res://code/scripts/combat/weapon_container.gd" id="5_nscr4"]
+[ext_resource type="Script" uid="uid://dvdyeqmp76jws" path="res://code/scripts/player/camera_target.gd" id="6_r2wla"]
+[ext_resource type="Texture2D" uid="uid://pscbqiurac04" path="res://art/graphics/2d/interface/crosshair.png" id="7_jnc5r"]
+[ext_resource type="PackedScene" uid="uid://cetteqdfy30yl" path="res://game/components/c_hitbox.tscn" id="8_7r6q3"]
+[ext_resource type="PackedScene" uid="uid://b3y0knjy8c1ed" path="res://game/components/c_health.tscn" id="9_okrjv"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_7gq5o"]
+radius = 0.25
+height = 1.0
+
+[node name="player" type="Node3D" unique_id=151985091 node_paths=PackedStringArray("renderer") groups=["Player"]]
+script = ExtResource("1_e3dqm")
+character = ExtResource("2_winpx")
+weapon = ExtResource("3_okrjv")
+renderer = NodePath("controller/renderer")
+
+[node name="controller" type="CharacterBody3D" parent="." unique_id=1685434274]
+
+[node name="renderer" parent="controller" unique_id=1713501760 node_paths=PackedStringArray("character") instance=ExtResource("3_lvn5y")]
+character = NodePath("../..")
+
+[node name="weapon" type="Node3D" parent="controller" unique_id=1887801862 node_paths=PackedStringArray("character")]
+script = ExtResource("5_nscr4")
+character = NodePath("../..")
+
+[node name="handle" type="Node3D" parent="controller/weapon" unique_id=1589936251]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18900001, 0.252, -0.063)
+
+[node name="spawner" type="Node3D" parent="controller/weapon" unique_id=1719964088]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, -0.5)
+
+[node name="firerate" type="Timer" parent="controller/weapon" unique_id=1115320603]
+
+[node name="crosshair" type="Node3D" parent="controller" unique_id=1804061488 node_paths=PackedStringArray("player", "cam")]
+script = ExtResource("6_r2wla")
+player = NodePath("../..")
+distance = 0.25
+auto_offset = true
+camera_offset = Vector3(0, 7, 8)
+cam = NodePath("../../camera")
+mask = 1
+max_fov = 70.0
+max_follow_distance = 5.0
+
+[node name="renderer" type="Sprite3D" parent="controller/crosshair" unique_id=1025025566]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.5, 0)
+pixel_size = 0.0625
+billboard = 1
+texture_filter = 0
+texture = ExtResource("7_jnc5r")
+
+[node name="shape" type="CollisionShape3D" parent="controller" unique_id=2005989377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("CapsuleShape3D_7gq5o")
+
+[node name="c_hitbox" parent="controller" unique_id=827006528 node_paths=PackedStringArray("master") instance=ExtResource("8_7r6q3")]
+master = NodePath("../..")
+
+[node name="shape" type="CollisionShape3D" parent="controller/c_hitbox" unique_id=418625316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("CapsuleShape3D_7gq5o")
+
+[node name="c_health" parent="controller" unique_id=586320341 instance=ExtResource("9_okrjv")]
+
+[node name="camera" type="Camera3D" parent="." unique_id=2077945085]
+transform = Transform3D(1, 0, 0, 0, 0.7071068, 0.7071068, 0, -0.7071068, 0.7071068, 0, 7, 8.5)
+fov = 60.0
+
+[connection signal="timeout" from="controller/weapon/firerate" to="controller/weapon" method="fire_cooldown"]

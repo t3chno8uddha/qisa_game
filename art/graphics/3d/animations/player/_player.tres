@@ -1,0 +1,10 @@
+[gd_resource type="AnimationLibrary" format=3 uid="uid://dbput34mbuuqu"]
+
+[ext_resource type="Animation" uid="uid://c4m2amwx7fop3" path="res://art/graphics/3d/animations/player/idle.res" id="1_xcjxi"]
+[ext_resource type="Animation" uid="uid://dcs6a8twi5q3q" path="res://art/graphics/3d/animations/player/run.res" id="2_im7ki"]
+
+[resource]
+_data = {
+&"idle": ExtResource("1_xcjxi"),
+&"run": ExtResource("2_im7ki")
+}

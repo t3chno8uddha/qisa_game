@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://bik2p2ykdvi76"]
+
+[ext_resource type="Script" uid="uid://b1pbseo06shd5" path="res://code/scripts/combat/attacks/attack.gd" id="1_7o6ui"]
+[ext_resource type="Texture2D" uid="uid://5p7gkrvtj65y" path="res://art/graphics/2d/sprites/weapons/cowboys/magnum/magnum_fire.png" id="2_2ikch"]
+[ext_resource type="PackedScene" uid="uid://b3y0knjy8c1ed" path="res://game/components/c_health.tscn" id="3_pwecn"]
+[ext_resource type="PackedScene" uid="uid://6fgqrllni11i" path="res://game/components/c_expiration.tscn" id="4_vdpex"]
+[ext_resource type="PackedScene" uid="uid://cetteqdfy30yl" path="res://game/components/c_hitbox.tscn" id="5_vk8by"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_qsxix"]
+radius = 0.2
+height = 0.67499995
+
+[node name="fire_magnum" type="Node3D" unique_id=1115885141 groups=["Attack"]]
+script = ExtResource("1_7o6ui")
+
+[node name="sprite" type="Sprite3D" parent="." unique_id=357621996]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 0, -4.371139e-08, 1, -1, 4.371139e-08, 1.9106855e-15, 0, 0, 0)
+pixel_size = 0.0625
+texture_filter = 0
+texture = ExtResource("2_2ikch")
+
+[node name="c_health" parent="." unique_id=232452813 instance=ExtResource("3_pwecn")]
+
+[node name="c_expiration" parent="." unique_id=474730743 instance=ExtResource("4_vdpex")]
+
+[node name="c_hitbox" parent="." unique_id=966984200 node_paths=PackedStringArray("master") instance=ExtResource("5_vk8by")]
+collision_mask = 0
+master = NodePath("..")
+
+[node name="shape" type="CollisionShape3D" parent="c_hitbox" unique_id=1125785151]
+transform = Transform3D(1.9106855e-15, -4.371139e-08, 1, -1, -4.371139e-08, 0, 4.371139e-08, -1, -4.371139e-08, -0.037500024, 1.639179e-09, 0)
+shape = SubResource("CapsuleShape3D_qsxix")
+
+[connection signal="timeout" from="c_expiration" to="." method="_timeout"]

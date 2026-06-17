@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://eee5t7xg7pe5"]
+
+[ext_resource type="Script" uid="uid://bokea4daumue0" path="res://code/scripts/player/upgrades/upgrade_card.gd" id="1_nhywy"]
+[ext_resource type="PackedScene" uid="uid://y3if4q1yqqp3" path="res://game/components/c_clickbox.tscn" id="2_3ost6"]
+[ext_resource type="Script" uid="uid://dq35lyro5e7n2" path="res://code/scripts/systems/components/clickbox.gd" id="3_7u0rs"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_r6aqk"]
+load_path = "res://.godot/imported/card.png-b9ab5a64ac30f6b29a3c3573d330819e.s3tc.ctex"
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2rdjy"]
+size = Vector3(2, 2.5, 0.25)
+
+[node name="upgrade_card" type="Sprite3D" unique_id=1831566429]
+transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0)
+texture = SubResource("CompressedTexture2D_r6aqk")
+script = ExtResource("1_nhywy")
+
+[node name="c_clickbox" parent="." unique_id=1597920730 instance=ExtResource("2_3ost6")]
+script = ExtResource("3_7u0rs")
+
+[node name="shape_3d" type="CollisionShape3D" parent="c_clickbox" unique_id=749955135]
+shape = SubResource("BoxShape3D_2rdjy")
+
+[node name="label" type="Label3D" parent="." unique_id=237350459]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.1)
+no_depth_test = true
+modulate = Color(0, 0, 0, 1)
+text = "upgrade_stat
+.
+upgrade_amount"
+autowrap_trim_flags = 0
+
+[connection signal="mouse_entered" from="c_clickbox" to="c_clickbox" method="_mouse_entered"]
+[connection signal="mouse_exited" from="c_clickbox" to="c_clickbox" method="_mouse_exited"]

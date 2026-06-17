@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://6fgqrllni11i"]
+
+[ext_resource type="Script" uid="uid://shxy2ysqpn1v" path="res://code/scripts/systems/components/expiration.gd" id="1_r14bk"]
+
+[node name="expiration" type="Timer" unique_id=392609530]
+wait_time = 10.0
+autostart = true
+script = ExtResource("1_r14bk")

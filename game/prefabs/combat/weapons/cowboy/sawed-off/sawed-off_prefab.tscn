@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://cnknfdun1xb0m"]
+
+[ext_resource type="Script" uid="uid://b6lbt6rpos00y" path="res://code/scripts/systems/resources/weapons/weapon_node.gd" id="1_espu1"]
+[ext_resource type="ArrayMesh" uid="uid://ba6t1q60v742d" path="res://art/graphics/3d/meshes/items/item_sawed-off.res" id="2_8l27q"]
+
+[sub_resource type="Animation" id="Animation_espu1"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("head/pivot/mesh:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0.08726646, -0.013962634)]
+}
+
+[sub_resource type="Animation" id="Animation_8l27q"]
+resource_name = "fire"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("head/pivot/mesh:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-0.7853982, 0.08726646, 0), Vector3(0, 0.08726646, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_inrax"]
+_data = {
+&"RESET": SubResource("Animation_espu1"),
+&"fire": SubResource("Animation_8l27q")
+}
+
+[node name="sawed-off" type="Node3D" unique_id=1451326900 node_paths=PackedStringArray("pivot")]
+script = ExtResource("1_espu1")
+pivot = NodePath("head/pivot")
+
+[node name="spawner" type="Node3D" parent="." unique_id=1660659851]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, -0.8)
+
+[node name="head" type="BoneAttachment3D" parent="." unique_id=2018328631]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0.37239584, 0)
+rotation_edit_mode = 1
+bone_name = "head"
+bone_idx = 1
+use_external_skeleton = true
+external_skeleton = NodePath("../../../renderer/rig/Skeleton3D")
+
+[node name="pivot" type="Node3D" parent="head" unique_id=1613755790]
+transform = Transform3D(0.9960976, 0.01390905, 0.087155715, -0.01396218, 0.99990255, 0, -0.08714724, -0.0012168841, 0.9961944, 0, -0.09900001, 0)
+
+[node name="mesh" type="MeshInstance3D" parent="head/pivot" unique_id=1389656780]
+transform = Transform3D(0.9960976, 0.01390905, 0.08715574, -0.01396218, 0.99990255, 0, -0.08714724, -0.0012168841, 0.9961947, 0, 0, 0)
+mesh = ExtResource("2_8l27q")
+skeleton = NodePath("../../../..")
+
+[node name="hand_L" type="BoneAttachment3D" parent="head/pivot/mesh" unique_id=157567598]
+transform = Transform3D(1, 5.9604645e-08, 2.6054011e-15, 0, -4.3711392e-08, 0.9999998, 5.9604638e-08, -1.0000001, -4.371138e-08, 0, 0, 0.313)
+bone_name = "hand_L"
+bone_idx = 3
+override_pose = true
+use_external_skeleton = true
+external_skeleton = NodePath("../../../../../../renderer/rig/Skeleton3D")
+
+[node name="hand_R" type="BoneAttachment3D" parent="head/pivot/mesh" unique_id=994115208]
+transform = Transform3D(0.99999994, 2.648449e-08, 3.178138e-08, -1.9790605e-09, -5.116197e-08, 0.99999976, 2.980232e-08, -1, -3.6027966e-08, -0.06299999, -0.03149999, 0.094500005)
+bone_name = "hand_R"
+bone_idx = 2
+override_pose = true
+use_external_skeleton = true
+external_skeleton = NodePath("../../../../../../renderer/rig/Skeleton3D")
+
+[node name="animator" type="AnimationPlayer" parent="." unique_id=365111516]
+libraries/ = SubResource("AnimationLibrary_inrax")

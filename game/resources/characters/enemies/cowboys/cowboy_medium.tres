@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EnemyCharacter" format=3 uid="uid://buusmxmdxjou7"]
+
+[ext_resource type="PackedScene" uid="uid://dk1d3nt0wvt12" path="res://game/prefabs/combat/enemies/medium.tscn" id="1_gai38"]
+[ext_resource type="Script" uid="uid://bdjg446kxouu3" path="res://code/scripts/systems/resources/characters/enemy_character.gd" id="1_xexs6"]
+[ext_resource type="ArrayMesh" uid="uid://c7k8x2ltp315l" path="res://art/graphics/3d/meshes/characters/enemies/cowboy/medium_cowboy_a.res" id="2_uo056"]
+[ext_resource type="Resource" uid="uid://dd4hf7kc8qshw" path="res://game/resources/weapons/cowboy/_magnum.tres" id="3_btu41"]
+
+[resource]
+script = ExtResource("1_xexs6")
+attack_range = 8.0
+leave_range = 2.0
+weapon = ExtResource("3_btu41")
+container = ExtResource("1_gai38")
+speed = 4.0
+skin = ExtResource("2_uo056")
+prefix = "_enemy_medium"
+metadata/_custom_type_script = "uid://bdjg446kxouu3"

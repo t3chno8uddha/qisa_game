@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bvpcmypmkleev"]
+
+[ext_resource type="Texture2D" uid="uid://besrul87c63dw" path="res://art/graphics/2d/textures/buildings/tailor_samurai.png" id="1_jbfjh"]
+
+[resource]
+resource_name = "tailor_samurai"
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+cull_mode = 2
+shading_mode = 0
+albedo_texture = ExtResource("1_jbfjh")
+texture_filter = 0

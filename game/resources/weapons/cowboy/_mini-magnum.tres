@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Weapon" format=3 uid="uid://bj7njojbhe3ut"]
+
+[ext_resource type="PackedScene" uid="uid://bmxllm6iry0n1" path="res://game/prefabs/combat/weapons/cowboy/mini-magnum/mini-magnum_fire.tscn" id="1_oodib"]
+[ext_resource type="PackedScene" uid="uid://blddvlmsllknp" path="res://game/prefabs/combat/weapons/cowboy/mini-magnum/mini-magnum_prefab.tscn" id="2_gm6cv"]
+[ext_resource type="Script" uid="uid://c4qw6b21gf06e" path="res://code/scripts/systems/resources/weapons/weapon.gd" id="3_h308q"]
+
+[resource]
+script = ExtResource("3_h308q")
+magazine = 6
+renderer = ExtResource("2_gm6cv")
+fire = ExtResource("1_oodib")
+accuracy = 1.0
+metadata/_custom_type_script = "uid://c4qw6b21gf06e"

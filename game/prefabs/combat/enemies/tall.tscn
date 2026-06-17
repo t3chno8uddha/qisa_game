@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bshebo5cdiwf0"]
+
+[ext_resource type="Script" uid="uid://bfe2f4fu8ccxm" path="res://code/scripts/enemy_container.gd" id="1_idn63"]
+[ext_resource type="PackedScene" uid="uid://2p61re32qf0y" path="res://game/prefabs/renderers/enemy_tall.tscn" id="2_qco6t"]
+[ext_resource type="Script" uid="uid://bylbkkkewarkl" path="res://code/scripts/combat/weapon_container.gd" id="3_ysmju"]
+[ext_resource type="PackedScene" uid="uid://cetteqdfy30yl" path="res://game/components/c_hitbox.tscn" id="4_jwj1p"]
+[ext_resource type="PackedScene" uid="uid://b3y0knjy8c1ed" path="res://game/components/c_health.tscn" id="5_idn63"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_7gq5o"]
+height = 1.5
+
+[node name="tall" type="CharacterBody3D" unique_id=1729777782 node_paths=PackedStringArray("controller", "renderer") groups=["Enemy"]]
+script = ExtResource("1_idn63")
+controller = NodePath(".")
+renderer = NodePath("renderer")
+alliance = 1
+
+[node name="renderer" parent="." unique_id=571675553 node_paths=PackedStringArray("character") instance=ExtResource("2_qco6t")]
+character = NodePath("..")
+
+[node name="weapon" type="Node3D" parent="." unique_id=1720355893 node_paths=PackedStringArray("character")]
+script = ExtResource("3_ysmju")
+character = NodePath("..")
+
+[node name="handle" type="Node3D" parent="weapon" unique_id=1155899013]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.31500003, 0.63, -0.18900001)
+
+[node name="spawner" type="Node3D" parent="weapon" unique_id=812041508]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -0.5)
+
+[node name="firerate" type="Timer" parent="weapon" unique_id=2044382729]
+
+[node name="shape" type="CollisionShape3D" parent="." unique_id=163303458]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+shape = SubResource("CapsuleShape3D_7gq5o")
+
+[node name="c_hitbox" parent="." unique_id=1698303919 node_paths=PackedStringArray("master") instance=ExtResource("4_jwj1p")]
+master = NodePath("..")
+
+[node name="shape" type="CollisionShape3D" parent="c_hitbox" unique_id=1241052495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+shape = SubResource("CapsuleShape3D_7gq5o")
+
+[node name="c_health" parent="." unique_id=586320341 instance=ExtResource("5_idn63")]
+
+[connection signal="timeout" from="weapon/firerate" to="weapon" method="fire_cooldown"]

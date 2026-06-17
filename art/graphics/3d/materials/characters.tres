@@ -1,0 +1,32 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cks33j0dluc78"]
+
+[ext_resource type="Texture2D" uid="uid://cubu8o47ijdpn" path="res://art/graphics/2d/textures/palette_characters.png" id="1_8q7qg"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g31ld"]
+render_priority = 1
+transparency = 1
+shading_mode = 0
+grow = true
+grow_amount = 0.05
+stencil_mode = 3
+stencil_flags = 1
+stencil_compare = 5
+metadata/_stencil_owned = true
+
+[resource]
+resource_name = "outlaw"
+next_pass = SubResource("StandardMaterial3D_g31ld")
+shading_mode = 0
+diffuse_mode = 3
+specular_mode = 2
+albedo_texture = ExtResource("1_8q7qg")
+uv1_triplanar_sharpness = 1.06323e-05
+texture_filter = 0
+texture_repeat = false
+grow_amount = 0.005
+fov_override = 140.5
+proximity_fade_distance = 35.6
+stencil_mode = 1
+stencil_flags = 2
+stencil_color = Color(1, 1, 1, 1)
+stencil_outline_thickness = 0.05

@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://2p61re32qf0y"]
+
+[ext_resource type="Script" uid="uid://b5ucjypki8scx" path="res://code/scripts/character_animator.gd" id="1_38g2y"]
+[ext_resource type="ArrayMesh" uid="uid://b0y3noyljehol" path="res://art/graphics/3d/meshes/characters/enemies/cowboy/tall_cowboy_a.res" id="2_fhqkl"]
+[ext_resource type="Animation" uid="uid://by6mitjhdbaof" path="res://art/graphics/3d/animations/enemy_tall/idle.res" id="3_plupp"]
+[ext_resource type="Animation" uid="uid://snul8hfy611b" path="res://art/graphics/3d/animations/enemy_tall/run.res" id="4_8qiok"]
+
+[sub_resource type="Skin" id="Skin_lxbmx"]
+resource_name = "Skin"
+bind_count = 7
+bind/0/name = &"body"
+bind/0/bone = -1
+bind/0/pose = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.375, 0)
+bind/1/name = &"head"
+bind/1/bone = -1
+bind/1/pose = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.8125, 0)
+bind/2/name = &"hand_L"
+bind/2/bone = -1
+bind/2/pose = Transform3D(-1, 0, 1.509958e-07, 0, -1, 0, 1.509958e-07, 0, 1, 0.375, 0.4375, -5.6623428e-08)
+bind/3/name = &"hand_R"
+bind/3/bone = -1
+bind/3/pose = Transform3D(-1, 0, -3.8941437e-07, 0, -1, 0, -3.8941437e-07, 0, 1, -0.375, 0.4375, -1.4603039e-07)
+bind/4/name = &"leg_L"
+bind/4/bone = -1
+bind/4/pose = Transform3D(4.371139e-08, 0, 1, 0, -1.0000001, 0, 1, 0, -4.371139e-08, -8.195885e-09, 0.37500003, -0.1875)
+bind/5/name = &"leg_R"
+bind/5/bone = -1
+bind/5/pose = Transform3D(4.371139e-08, 0, -1, 0, -1.0000001, 0, -1, 0, -4.371139e-08, 8.195885e-09, 0.37500003, -0.1875)
+bind/6/name = &"neutral_bone"
+bind/6/bone = -1
+bind/6/pose = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_40gtx"]
+_data = {
+&"idle": ExtResource("3_plupp"),
+&"run": ExtResource("4_8qiok")
+}
+
+[node name="renderer" type="Node3D" unique_id=571675553]
+script = ExtResource("1_38g2y")
+
+[node name="rig" type="Node3D" parent="." unique_id=957384431]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="Skeleton3D" type="Skeleton3D" parent="rig" unique_id=1598222735]
+bones/0/name = "body"
+bones/0/parent = -1
+bones/0/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.375, 0)
+bones/0/enabled = true
+bones/0/position = Vector3(0, 0.375, 0)
+bones/0/rotation = Quaternion(0, 0, 0, 1)
+bones/0/scale = Vector3(1, 1, 1)
+bones/1/name = "head"
+bones/1/parent = 0
+bones/1/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4375, 0)
+bones/1/enabled = true
+bones/1/position = Vector3(0, 0.4375, 0)
+bones/1/rotation = Quaternion(0, 0, 0, 1)
+bones/1/scale = Vector3(1, 1, 1)
+bones/2/name = "hand_L"
+bones/2/parent = 0
+bones/2/rest = Transform3D(-1, 0, 1.509958e-07, 0, -1, 0, 1.509958e-07, 0, 1, 0.375, 0.0625, 0)
+bones/2/enabled = true
+bones/2/position = Vector3(0.375, 0.0625, 0)
+bones/2/rotation = Quaternion(7.54979e-08, 0, 1, 0)
+bones/2/scale = Vector3(1, 1, 1)
+bones/3/name = "hand_R"
+bones/3/parent = 0
+bones/3/rest = Transform3D(-1, 0, -3.8941437e-07, 0, -1, 0, -3.8941437e-07, 0, 1, -0.375, 0.0625, 0)
+bones/3/enabled = true
+bones/3/position = Vector3(-0.375, 0.0625, 0)
+bones/3/rotation = Quaternion(-1.9470718e-07, 0, 1, 0)
+bones/3/scale = Vector3(1, 1, 1)
+bones/4/name = "leg_L"
+bones/4/parent = 0
+bones/4/rest = Transform3D(0, 0, 1, 0, -0.99999994, 0, 1, 0, 0, 0.1875, 0, 0)
+bones/4/enabled = true
+bones/4/position = Vector3(0.1875, 0, 0)
+bones/4/rotation = Quaternion(0.7071068, 0, 0.7071068, 0)
+bones/4/scale = Vector3(1, 0.99999994, 1)
+bones/5/name = "leg_R"
+bones/5/parent = 0
+bones/5/rest = Transform3D(0, 0, -1, 0, -0.99999994, 0, -1, 0, 0, -0.1875, 0, 0)
+bones/5/enabled = true
+bones/5/position = Vector3(-0.1875, 0, 0)
+bones/5/rotation = Quaternion(0.7071068, 0, -0.7071068, 0)
+bones/5/scale = Vector3(1, 0.99999994, 1)
+bones/6/name = "neutral_bone"
+bones/6/parent = -1
+bones/6/rest = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+bones/6/enabled = true
+bones/6/position = Vector3(0, 0, 0)
+bones/6/rotation = Quaternion(-0.70710677, 0, 0, 0.70710677)
+bones/6/scale = Vector3(1, 1, 1)
+
+[node name="mesh" type="MeshInstance3D" parent="rig/Skeleton3D" unique_id=862335475]
+mesh = ExtResource("2_fhqkl")
+skin = SubResource("Skin_lxbmx")
+
+[node name="animator" type="AnimationPlayer" parent="." unique_id=397728627]
+libraries/ = SubResource("AnimationLibrary_40gtx")

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://d2sbrq78g1l0i"]
+
+[ext_resource type="Script" uid="uid://bylbkkkewarkl" path="res://code/scripts/combat/weapon_container.gd" id="1_ttqic"]
+
+[node name="c_weapon" type="Node3D" unique_id=690587221 node_paths=PackedStringArray("character")]
+script = ExtResource("1_ttqic")
+character = NodePath("")
+
+[node name="firerate" type="Timer" parent="." unique_id=468528288]
+
+[connection signal="timeout" from="firerate" to="." method="fire_cooldown"]

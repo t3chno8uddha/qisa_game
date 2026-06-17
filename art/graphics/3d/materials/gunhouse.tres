@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c87hc478h7kdx"]
+
+[resource]
+resource_name = "outlaw"
+cull_mode = 2
+shading_mode = 0
+diffuse_mode = 2
+specular_mode = 2
+texture_filter = 0
+grow_amount = 0.005
+fov_override = 140.5
+proximity_fade_distance = 35.6
+stencil_flags = 2
+stencil_outline_thickness = 0.025

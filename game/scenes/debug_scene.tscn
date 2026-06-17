@@ -1,0 +1,160 @@
+[gd_scene format=3 uid="uid://b24ilruit5xsb"]
+
+[ext_resource type="PackedScene" uid="uid://ut03g1o3an6l" path="res://game/prefabs/systems/game_events.tscn" id="1_kaqsw"]
+[ext_resource type="Material" uid="uid://bjuc4mfcdsxp" path="res://art/graphics/3d/materials/ground.tres" id="3_2rdjy"]
+[ext_resource type="Script" uid="uid://cahmthwp6bj53" path="res://code/scripts/combat/wave_system/wave_spawner.gd" id="3_xrv03"]
+[ext_resource type="PackedScene" uid="uid://dbiqmjpxjdy3m" path="res://game/prefabs/systems/upgrade_system.tscn" id="4_5h2hd"]
+[ext_resource type="Texture2D" uid="uid://jq5ocf66b6gw" path="res://art/graphics/2d/ui/health_fill.png" id="5_7rlvi"]
+[ext_resource type="Script" uid="uid://bdjg446kxouu3" path="res://code/scripts/systems/resources/characters/enemy_character.gd" id="6_gvm8i"]
+[ext_resource type="PackedScene" uid="uid://d0mf1b03dsj0m" path="res://game/prefabs/player.tscn" id="6_kr5ac"]
+[ext_resource type="Texture2D" uid="uid://5w73ssno3oj5" path="res://art/graphics/2d/ui/health.png" id="6_tr4oj"]
+[ext_resource type="Resource" uid="uid://buusmxmdxjou7" path="res://game/resources/characters/enemies/cowboys/cowboy_medium.tres" id="7_7rlvi"]
+[ext_resource type="Script" uid="uid://bikp5r8kpr7o5" path="res://code/scripts/interface/health_bar.gd" id="7_tr4oj"]
+[ext_resource type="Resource" uid="uid://bgbxa5lutydqn" path="res://game/resources/characters/enemies/cowboys/cowboy_short_b.tres" id="8_tr4oj"]
+[ext_resource type="Resource" uid="uid://bqoxacsxs75hl" path="res://game/resources/characters/enemies/cowboys/cowboy_tall.tres" id="9_f7fax"]
+
+[sub_resource type="Environment" id="Environment_hlo5j"]
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_hlo5j"]
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_2rdjy"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_wkmgs"]
+_surfaces = [{
+"aabb": AABB(-64, 0, -64, 128, 1e-05, 128),
+"format": 34896613377,
+"index_count": 6,
+"index_data": PackedByteArray(0, 0, 1, 0, 2, 0, 0, 0, 3, 0, 1, 0),
+"name": "ground",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray(255, 255, 0, 0, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 255, 255, 0, 0)
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_bhwkd"]
+resource_name = "ground_ground"
+_surfaces = [{
+"aabb": AABB(-64, 0, -64, 128, 1e-05, 128),
+"attribute_data": PackedByteArray(255, 255, 255, 255, 14, 15, 14, 15, 255, 255, 14, 15, 14, 15, 255, 255),
+"format": 34896613399,
+"index_count": 6,
+"index_data": PackedByteArray(0, 0, 1, 0, 2, 0, 0, 0, 3, 0, 1, 0),
+"material": ExtResource("3_2rdjy"),
+"name": "ground",
+"primitive": 3,
+"uv_scale": Vector4(17, 17, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray(255, 255, 0, 0, 255, 255, 255, 191, 0, 0, 0, 0, 0, 0, 255, 191, 255, 255, 0, 0, 0, 0, 255, 191, 0, 0, 0, 0, 255, 255, 255, 191, 255, 255, 255, 127, 255, 255, 255, 127, 255, 255, 255, 127, 255, 255, 255, 127)
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_wkmgs")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xrv03"]
+size = Vector3(128, 1, 128)
+
+[sub_resource type="LabelSettings" id="LabelSettings_7rlvi"]
+line_spacing = 0.0
+font_size = 32
+outline_size = 16
+outline_color = Color(0.45088884, 0.07815671, 0.117235065, 1)
+
+[node name="debug_scene" type="Node" unique_id=1187999555]
+
+[node name="game_events" parent="." unique_id=1853269792 instance=ExtResource("1_kaqsw")]
+
+[node name="environment" type="WorldEnvironment" parent="." unique_id=1562266266]
+environment = SubResource("Environment_hlo5j")
+camera_attributes = SubResource("CameraAttributesPractical_hlo5j")
+
+[node name="lighting" type="DirectionalLight3D" parent="." unique_id=289850036]
+transform = Transform3D(0.7071068, -0.5, 0.5, 0, 0.7071068, 0.7071068, -0.7071068, -0.5, 0.5, 0, 0, 0)
+shadow_enabled = true
+shadow_opacity = 0.75
+
+[node name="stage" type="Node3D" parent="." unique_id=467173415]
+
+[node name="nav_region" type="NavigationRegion3D" parent="stage" unique_id=174613305]
+navigation_mesh = SubResource("NavigationMesh_2rdjy")
+
+[node name="ground" type="MeshInstance3D" parent="stage/nav_region" unique_id=101693893]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.05, 0)
+mesh = SubResource("ArrayMesh_bhwkd")
+skeleton = NodePath("")
+
+[node name="area_3d" type="StaticBody3D" parent="stage/nav_region/ground" unique_id=31502043]
+collision_layer = 3
+collision_mask = 3
+
+[node name="collision_shape_3d" type="CollisionShape3D" parent="stage/nav_region/ground/area_3d" unique_id=1755383622]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+shape = SubResource("BoxShape3D_xrv03")
+
+[node name="player" parent="." unique_id=151985091 instance=ExtResource("6_kr5ac")]
+
+[node name="upgrade_system" parent="player/controller" parent_id_path=PackedInt32Array(151985091, 1685434274) index="6" unique_id=325419864 node_paths=PackedStringArray("player") instance=ExtResource("4_5h2hd")]
+player = NodePath("../..")
+_interval = 5.0
+
+[node name="player_ui" type="CanvasLayer" parent="player" unique_id=1179421914]
+
+[node name="margin_container" type="MarginContainer" parent="player/player_ui" unique_id=239785746]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -32.0
+offset_right = 32.0
+offset_bottom = 64.0
+grow_horizontal = 2
+pivot_offset_ratio = Vector2(0.5, 0)
+
+[node name="health_bar" type="TextureProgressBar" parent="player/player_ui/margin_container" unique_id=283048417 node_paths=PackedStringArray("health", "hp_text")]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+max_value = 3.0
+value = 2.0
+fill_mode = 5
+nine_patch_stretch = true
+texture_over = ExtResource("5_7rlvi")
+texture_progress = ExtResource("6_tr4oj")
+script = ExtResource("7_tr4oj")
+health = NodePath("../../../controller/c_health")
+hp_text = NodePath("health_text")
+
+[node name="health_text" type="Label" parent="player/player_ui/margin_container/health_bar" unique_id=572318187]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+text = "5"
+label_settings = SubResource("LabelSettings_7rlvi")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="wave_generator" type="Node3D" parent="." unique_id=861566310 node_paths=PackedStringArray("camera")]
+script = ExtResource("3_xrv03")
+enemies = Array[ExtResource("6_gvm8i")]([ExtResource("7_7rlvi"), ExtResource("8_tr4oj"), ExtResource("9_f7fax")])
+min_spawn_distance = 10.0
+max_spawn_distance = 15.0
+interval_start = 1.0
+interval_min = 1.0
+acceleration = 0.001
+camera = NodePath("../player/camera")
+
+[node name="min" type="Node3D" parent="wave_generator" unique_id=1510741556]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24, 0, 24)
+
+[node name="max" type="Node3D" parent="wave_generator" unique_id=302886420]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, -25)
+
+[node name="enemies" type="Node3D" parent="wave_generator" unique_id=137773128]
+
+[node name="spawn_timer" type="Timer" parent="wave_generator" unique_id=1230224311]
+
+[editable path="player"]

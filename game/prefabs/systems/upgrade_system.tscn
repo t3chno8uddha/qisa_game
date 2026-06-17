@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://dbiqmjpxjdy3m"]
+
+[ext_resource type="Script" uid="uid://by21fipp8uxja" path="res://code/scripts/player/upgrades/upgrade_system.gd" id="1_f0qtl"]
+[ext_resource type="PackedScene" uid="uid://eee5t7xg7pe5" path="res://game/prefabs/combat/upgrades/upgrade_card.tscn" id="2_4r72a"]
+[ext_resource type="Script" uid="uid://bujmsb3vbb3wb" path="res://code/scripts/player/upgrades/player_upgrade.gd" id="3_q077r"]
+
+[sub_resource type="Resource" id="Resource_kaqsw"]
+script = ExtResource("3_q077r")
+amount = 1.0
+metadata/_custom_type_script = "uid://bujmsb3vbb3wb"
+
+[sub_resource type="Resource" id="Resource_gvm8i"]
+script = ExtResource("3_q077r")
+stat = 1
+amount = 1.0
+metadata/_custom_type_script = "uid://bujmsb3vbb3wb"
+
+[sub_resource type="Resource" id="Resource_7rlvi"]
+script = ExtResource("3_q077r")
+stat = 2
+amount = 1.0
+metadata/_custom_type_script = "uid://bujmsb3vbb3wb"
+
+[sub_resource type="Resource" id="Resource_tr4oj"]
+script = ExtResource("3_q077r")
+stat = 3
+amount = 1.0
+metadata/_custom_type_script = "uid://bujmsb3vbb3wb"
+
+[sub_resource type="Resource" id="Resource_f7fax"]
+script = ExtResource("3_q077r")
+stat = 4
+amount = 2.0
+metadata/_custom_type_script = "uid://bujmsb3vbb3wb"
+
+[node name="upgrade_system" type="Node3D" unique_id=325419864 node_paths=PackedStringArray("player", "spawn_marker")]
+script = ExtResource("1_f0qtl")
+card_scene = ExtResource("2_4r72a")
+player = NodePath("")
+spawn_marker = NodePath("spawn_marker")
+health_upgrade = SubResource("Resource_kaqsw")
+damage_upgrade = SubResource("Resource_gvm8i")
+rate_upgrade = SubResource("Resource_7rlvi")
+speed_upgrade = SubResource("Resource_tr4oj")
+velocity_upgrade = SubResource("Resource_f7fax")
+
+[node name="timer" type="Timer" parent="." unique_id=327577149]
+
+[node name="spawn_marker" type="Node3D" parent="." unique_id=492628121]
+transform = Transform3D(1, 0, 0, 0, 0.7071067, 0.7071067, 0, -0.7071067, 0.7071067, 0, 4, 4)

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Weapon" format=3 uid="uid://cwgcllj20cux6"]
+
+[ext_resource type="Script" uid="uid://c4qw6b21gf06e" path="res://code/scripts/systems/resources/weapons/weapon.gd" id="1_4j2fw"]
+[ext_resource type="PackedScene" uid="uid://dh35js57npca1" path="res://game/prefabs/combat/weapons/cowboy/sawed-off/sawed-off_fire.tscn" id="1_tmukq"]
+[ext_resource type="PackedScene" uid="uid://cnknfdun1xb0m" path="res://game/prefabs/combat/weapons/cowboy/sawed-off/sawed-off_prefab.tscn" id="2_eea6l"]
+
+[resource]
+script = ExtResource("1_4j2fw")
+magazine = 2
+firerate = 1.0
+reload_time = 2.0
+burst = 16
+renderer = ExtResource("2_eea6l")
+fire = ExtResource("1_tmukq")
+accuracy = 45.0
+metadata/_custom_type_script = "uid://c4qw6b21gf06e"

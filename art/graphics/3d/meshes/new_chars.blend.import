@@ -1,0 +1,286 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://k63lb6taf0ar"
+path="res://.godot/imported/new_chars.blend-6b26746607b22a1f3412f57b459de770.scn"
+
+[deps]
+
+source_file="res://art/graphics/3d/meshes/new_chars.blend"
+dest_files=["res://.godot/imported/new_chars.blend-6b26746607b22a1f3412f57b459de770.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"materials": {
+"characters": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://art/graphics/3d/materials/characters.tres",
+"use_external/path": "uid://cks33j0dluc78"
+}
+},
+"meshes": {
+"new_chars_cowboy_enemy_a_body": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_cowboy_enemy_a_body.res",
+"save_to_file/path": "uid://cvlesq4x4ikul"
+},
+"new_chars_cowboy_enemy_a_hand": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_cowboy_enemy_a_hand.res",
+"save_to_file/path": "uid://caolnu628bkrp"
+},
+"new_chars_cowboy_enemy_a_head": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_cowboy_enemy_a_head.res",
+"save_to_file/path": "uid://c7eql2lq6gp27"
+},
+"new_chars_cowboy_enemy_a_leg": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_cowboy_enemy_a_leg.res",
+"save_to_file/path": "uid://dky26jfene5su"
+},
+"new_chars_outlaw_body": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_outlaw_body.res",
+"save_to_file/path": "uid://tfcdfonchp3d"
+},
+"new_chars_outlaw_hand": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_outlaw_hand.res",
+"save_to_file/path": "uid://rnnibhppydn1"
+},
+"new_chars_outlaw_head": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_outlaw_head.res",
+"save_to_file/path": "uid://b3bkh87h1smc7"
+},
+"new_chars_outlaw_leg": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_outlaw_leg.res",
+"save_to_file/path": "uid://p0os78u1buw4"
+},
+"new_chars_outlaw_skin_a_body": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_outlaw_skin_a_body.res",
+"save_to_file/path": "uid://clueycpl6jth2"
+},
+"new_chars_outlaw_skin_a_hand": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_outlaw_skin_a_hand.res",
+"save_to_file/path": "uid://cbsruc1dktyq8"
+},
+"new_chars_outlaw_skin_a_head": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_outlaw_skin_a_head.res",
+"save_to_file/path": "uid://b4iea0y3nmict"
+},
+"new_chars_outlaw_skin_a_leg": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_outlaw_skin_a_leg.res",
+"save_to_file/path": "uid://crdl2msumngw6"
+},
+"new_chars_outlaw_skin_b_body": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_outlaw_skin_b_body.res",
+"save_to_file/path": "uid://cw1k3xyfxgmlo"
+},
+"new_chars_outlaw_skin_b_hand": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_outlaw_skin_b_hand.res",
+"save_to_file/path": "uid://c3tuoauanyjrt"
+},
+"new_chars_outlaw_skin_b_head": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_outlaw_skin_b_head.res",
+"save_to_file/path": "uid://b35d81pufndna"
+},
+"new_chars_outlaw_skin_b_leg": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_outlaw_skin_b_leg.res",
+"save_to_file/path": "uid://c423ol86tdg01"
+},
+"new_chars_thief_body": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_thief_body.res",
+"save_to_file/path": "uid://e5sa02vxgogx"
+},
+"new_chars_thief_hand": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_thief_hand.res",
+"save_to_file/path": "uid://bgj6dw7ypb0wi"
+},
+"new_chars_thief_head": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_thief_head.res",
+"save_to_file/path": "uid://di1k3ce7glysy"
+},
+"new_chars_thief_leg": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_thief_leg.res",
+"save_to_file/path": "uid://dg864onrgem3o"
+},
+"new_chars_vagabond_body": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_vagabond_body.res",
+"save_to_file/path": "uid://bgkrgd2oqxdvo"
+},
+"new_chars_vagabond_hand": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_vagabond_hand.res",
+"save_to_file/path": "uid://b37mmhoxyg3ms"
+},
+"new_chars_vagabond_head": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_vagabond_head.res",
+"save_to_file/path": "uid://ch2koic8rsuxg"
+},
+"new_chars_vagabond_leg": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://art/graphics/3d/meshes/old/characters/new_chars_vagabond_leg.res",
+"save_to_file/path": "uid://crff2havtu777"
+}
+}
+}
+blender/nodes/visible=0
+blender/nodes/active_collection_only=false
+blender/nodes/punctual_lights=true
+blender/nodes/cameras=true
+blender/nodes/custom_properties=true
+blender/nodes/modifiers=1
+blender/meshes/colors=false
+blender/meshes/uvs=true
+blender/meshes/normals=true
+blender/meshes/export_geometry_nodes_instances=false
+blender/meshes/gpu_instances=false
+blender/meshes/tangents=true
+blender/meshes/skins=2
+blender/meshes/export_bones_deforming_mesh_only=false
+blender/materials/unpack_enabled=true
+blender/materials/export_materials=1
+blender/animation/limit_playback=true
+blender/animation/always_sample=true
+blender/animation/group_tracks=true
+gltf/naming_version=2

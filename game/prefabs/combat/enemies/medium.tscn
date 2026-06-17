@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://dk1d3nt0wvt12"]
+
+[ext_resource type="Script" uid="uid://bfe2f4fu8ccxm" path="res://code/scripts/enemy_container.gd" id="1_x5hmo"]
+[ext_resource type="PackedScene" uid="uid://beesg7x2sa5iu" path="res://game/prefabs/renderers/enemy_medium.tscn" id="3_54flr"]
+[ext_resource type="PackedScene" uid="uid://d2sbrq78g1l0i" path="res://game/components/c_weapon.tscn" id="3_pxdxs"]
+[ext_resource type="PackedScene" uid="uid://cetteqdfy30yl" path="res://game/components/c_hitbox.tscn" id="4_pxdxs"]
+[ext_resource type="PackedScene" uid="uid://b3y0knjy8c1ed" path="res://game/components/c_health.tscn" id="5_54flr"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_7gq5o"]
+height = 1.0
+
+[node name="medium" type="CharacterBody3D" unique_id=2107711611 node_paths=PackedStringArray("controller", "renderer") groups=["Enemy"]]
+script = ExtResource("1_x5hmo")
+controller = NodePath(".")
+renderer = NodePath("renderer")
+alliance = 1
+
+[node name="renderer" parent="." unique_id=1074332549 node_paths=PackedStringArray("character") instance=ExtResource("3_54flr")]
+character = NodePath("..")
+
+[node name="weapon" parent="." unique_id=690587221 node_paths=PackedStringArray("character") instance=ExtResource("3_pxdxs")]
+character = NodePath("..")
+
+[node name="handle" type="Node3D" parent="weapon" unique_id=1878983440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.31500003, 0.37800002, -0.126)
+
+[node name="spawner" type="Node3D" parent="weapon" unique_id=1404016263]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, -0.5)
+
+[node name="shape" type="CollisionShape3D" parent="." unique_id=1266358545]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("CapsuleShape3D_7gq5o")
+
+[node name="c_hitbox" parent="." unique_id=1698303919 node_paths=PackedStringArray("master") instance=ExtResource("4_pxdxs")]
+master = NodePath("..")
+
+[node name="shape" type="CollisionShape3D" parent="c_hitbox" unique_id=265240701]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("CapsuleShape3D_7gq5o")
+
+[node name="c_health" parent="." unique_id=586320341 instance=ExtResource("5_54flr")]

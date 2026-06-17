@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://buv53kqh0p6gu"]
+
+[ext_resource type="Texture2D" uid="uid://cl0l4rpvamhwe" path="res://art/graphics/2d/textures/buildings/armory_cowboy.png" id="1_ldfss"]
+
+[resource]
+resource_name = "gunhouse"
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+cull_mode = 2
+shading_mode = 0
+albedo_texture = ExtResource("1_ldfss")
+texture_filter = 0

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="EnemyCharacter" format=3 uid="uid://brk6ry6dan6w2"]
+
+[ext_resource type="Script" uid="uid://bdjg446kxouu3" path="res://code/scripts/systems/resources/characters/enemy_character.gd" id="1_4s0kc"]
+[ext_resource type="PackedScene" uid="uid://3fnefigtplk0" path="res://game/prefabs/combat/enemies/short.tscn" id="1_s4utr"]
+[ext_resource type="ArrayMesh" uid="uid://hkhqgfmh0iit" path="res://art/graphics/3d/meshes/characters/enemies/cowboy/short_cowboy_a.res" id="2_qrbeo"]
+[ext_resource type="Resource" uid="uid://dqjgq1lhvod6a" path="res://game/resources/weapons/cowboy/_shank.tres" id="3_udjju"]
+
+[resource]
+script = ExtResource("1_4s0kc")
+vision_range = 16.0
+attack_range = 1.0
+leave_range = 2.0
+weapon = ExtResource("3_udjju")
+container = ExtResource("1_s4utr")
+speed = 6.0
+skin = ExtResource("2_qrbeo")
+prefix = "_enemy_short"
+metadata/_custom_type_script = "uid://bdjg446kxouu3"

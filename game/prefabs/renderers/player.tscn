@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://br2nahj7ol7u3"]
+
+[ext_resource type="Script" uid="uid://b5ucjypki8scx" path="res://code/scripts/character_animator.gd" id="1_su2ql"]
+[ext_resource type="ArrayMesh" uid="uid://1j3x7sww1aj2" path="res://art/graphics/3d/meshes/characters/players/cowboy/player_outlaw.res" id="2_5uqxm"]
+[ext_resource type="Animation" uid="uid://dg5jfwr1tjqsy" path="res://art/graphics/3d/animations/player/idle.res" id="3_8qjn4"]
+[ext_resource type="Animation" uid="uid://ckpq1snsofihw" path="res://art/graphics/3d/animations/player/run.res" id="4_8b6sj"]
+[ext_resource type="Animation" uid="uid://dxuhebtblduvq" path="res://art/graphics/3d/animations/player/roll.res" id="4_8qjn4"]
+
+[sub_resource type="Skin" id="Skin_gfseq"]
+resource_name = "Skin"
+bind_count = 6
+bind/0/name = &"body"
+bind/0/bone = -1
+bind/0/pose = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.125, 0)
+bind/1/name = &"head"
+bind/1/bone = -1
+bind/1/pose = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.375, 0)
+bind/2/name = &"hand_L"
+bind/2/bone = -1
+bind/2/pose = Transform3D(-1, 0, 8.742278e-08, 0, -1, 0, 8.742278e-08, 0, 1, 0.25, 0.1875, -2.1855694e-08)
+bind/3/name = &"hand_R"
+bind/3/bone = -1
+bind/3/pose = Transform3D(-1, 0, -8.742278e-08, 0, -1, 0, -8.742278e-08, 0, 1, -0.25, 0.1875, -2.1855694e-08)
+bind/4/name = &"leg_L"
+bind/4/bone = -1
+bind/4/pose = Transform3D(-1, 0, 5.6425995e-07, 0, -1, 0, 5.6425995e-07, 0, 1, 0.125, 0.125, -7.0532494e-08)
+bind/5/name = &"leg_R"
+bind/5/bone = -1
+bind/5/pose = Transform3D(-1, 0, -5.6425995e-07, 0, -1, 0, -5.6425995e-07, 0, 1, -0.125, 0.125, -7.0532494e-08)
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3txap"]
+_data = {
+&"idle": ExtResource("3_8qjn4"),
+&"roll": ExtResource("4_8qjn4"),
+&"run": ExtResource("4_8b6sj")
+}
+
+[node name="graphics" type="Node3D" unique_id=1713501760]
+script = ExtResource("1_su2ql")
+
+[node name="rig" type="Node3D" parent="." unique_id=1452795330]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="Skeleton3D" type="Skeleton3D" parent="rig" unique_id=459566254]
+bones/0/name = "body"
+bones/0/parent = -1
+bones/0/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.125, 0)
+bones/0/enabled = true
+bones/0/position = Vector3(0, 0.125, 0)
+bones/0/rotation = Quaternion(0, 0, 0, 1)
+bones/0/scale = Vector3(1, 1, 1)
+bones/1/name = "head"
+bones/1/parent = 0
+bones/1/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
+bones/1/enabled = true
+bones/1/position = Vector3(0, 0.25, 0)
+bones/1/rotation = Quaternion(0, 0, 0, 1)
+bones/1/scale = Vector3(1, 1, 1)
+bones/2/name = "hand_L"
+bones/2/parent = 0
+bones/2/rest = Transform3D(-1, 0, 8.742278e-08, 0, -1, 0, 8.742278e-08, 0, 1, 0.25, 0.0625, 0)
+bones/2/enabled = true
+bones/2/position = Vector3(0.25, 0.0625, 0.0625)
+bones/2/rotation = Quaternion(1.6292068e-07, 0, 1, 0)
+bones/2/scale = Vector3(1, 1, 1)
+bones/3/name = "hand_R"
+bones/3/parent = 0
+bones/3/rest = Transform3D(-1, 0, -8.742278e-08, 0, -1, 0, -8.742278e-08, 0, 1, -0.25, 0.0625, 0)
+bones/3/enabled = true
+bones/3/position = Vector3(-0.25, 0.0625, 0.0625)
+bones/3/rotation = Quaternion(-4.371139e-08, 0, 1, 0)
+bones/3/scale = Vector3(1, 1, 1)
+bones/4/name = "leg_L"
+bones/4/parent = 0
+bones/4/rest = Transform3D(-1, 0, 5.6425995e-07, 0, -1, 0, 5.6425995e-07, 0, 1, 0.125, 0, 0)
+bones/4/enabled = true
+bones/4/position = Vector3(0.125, 0, 0)
+bones/4/rotation = Quaternion(2.8212997e-07, 0, 1, 0)
+bones/4/scale = Vector3(1, 1, 1)
+bones/5/name = "leg_R"
+bones/5/parent = 0
+bones/5/rest = Transform3D(-1, 0, -5.6425995e-07, 0, -1, 0, -5.6425995e-07, 0, 1, -0.125, 0, 0)
+bones/5/enabled = true
+bones/5/position = Vector3(-0.125, 0, 0)
+bones/5/rotation = Quaternion(-2.8212997e-07, 0, 1, 0)
+bones/5/scale = Vector3(1, 1, 1)
+
+[node name="mesh" type="MeshInstance3D" parent="rig/Skeleton3D" unique_id=79900128]
+mesh = ExtResource("2_5uqxm")
+skin = SubResource("Skin_gfseq")
+
+[node name="animator" type="AnimationPlayer" parent="." unique_id=1941946827]
+libraries/ = SubResource("AnimationLibrary_3txap")

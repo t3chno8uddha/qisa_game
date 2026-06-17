@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b00pb7jy6wdu"]
+
+[ext_resource type="Texture2D" uid="uid://daog8fsu8bmf3" path="res://art/graphics/2d/textures/buildings/tailor_victorian.png" id="1_3frky"]
+
+[resource]
+resource_name = "tailor_victorian"
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+cull_mode = 2
+shading_mode = 0
+albedo_texture = ExtResource("1_3frky")
+texture_filter = 2
